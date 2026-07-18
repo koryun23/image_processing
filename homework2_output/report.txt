@@ -1,0 +1,12 @@
+I used Pedro Porro (referred as player1 throughout the code) and Enzo Fernandez(player2)
+
+When cutting and placing the faces together, I used a slight offset for Enzo, as the middle line was
+not quite in the middle of his face, so I had to move it to the left a little bit.
+I also scaled his face vertically, and then, in step 3 geometric collage, it looks like the faces
+do match to some extent. Of course it wasn't perfect - the lips and teeth were off, and the right
+half of face was wider, but it was still close in my opinion.
+
+The offsets are defined in the code as static constants.
+
+In the code, I specified as comments in some places where I used AI as a means of help. Apart from the textbook,
+I also used AI to help myself in writing the logic for histogram creation.
